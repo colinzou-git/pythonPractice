@@ -1,0 +1,13 @@
+full binary tree (FBT)
+complete binary tree (CBT)
+perfect binary tree (PBT)
+
+select sort: heap sort: complete binary tree: use a list to represent CBT: 
+leftchild = rootIdx x 2 + 1, rightChild = rootIdx x 2 + 2.
+import heapq
+heapq.heapify(list) : build a min heap, time cost O(n)
+heapq.heappop(list)
+heapq.heappush(list, x)
+lstReverse = [-x for x in nums]
+heapq.heapify(lstReverse)
+
